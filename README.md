@@ -4,6 +4,10 @@ An artistic, interactive pairing of a **procedural 3D sunflower model** and a **
 
 ---
 
+## Where to start
+
+Start with the web experience if you only want to change the letter. Follow the Blender section when you need to regenerate the flower itself.
+
 ## 📸 Interactive Web Experience & 3D Sunflower Screenshot
 
 <p align="center">
